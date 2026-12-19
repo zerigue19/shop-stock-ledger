@@ -1,0 +1,5 @@
+sku,name,price,cost,stock,unit,low_stock
+MILK1,Milk 1L,12.50,9.00,24,pcs,6
+BREAD,Bread loaf,3.00,1.80,40,pcs,10
+EGGS12,Eggs 12,18.00,13.50,15,box,4
+TEA250,Tea 250g,25.00,18.00,8,pcs,3
